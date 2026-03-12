@@ -9,7 +9,7 @@ import { useCallback } from "react";
  * For other slices: shows 2D viewer, hides 3D/carousel, unpins 3D
  */
 export function useApplyAnnotationSliceVisibility() {
-  const { actions } = fos.useRenderConfig3d();
+  const actions = fos.useRenderConfig3dActions();
 
   return useCallback(
     (sliceName: string) => {

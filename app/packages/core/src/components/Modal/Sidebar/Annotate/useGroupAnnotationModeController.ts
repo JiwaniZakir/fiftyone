@@ -16,10 +16,8 @@ import { useRecoilState } from "recoil";
  */
 export function useGroupAnnotationModeController() {
   const mode = useModalMode();
-  const {
-    state: { is3dVisibleSetting: threeDVisible },
-    actions,
-  } = fos.useRenderConfig3d();
+  const { is3dVisibleSetting: threeDVisible } = fos.useRenderConfig3dState();
+  const actions = fos.useRenderConfig3dActions();
   const [modalGroupSliceValue, setModalGroupSliceValue] = useRecoilState(
     fos.modalGroupSlice
   );
